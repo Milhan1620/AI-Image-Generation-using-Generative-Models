@@ -1,61 +1,80 @@
-# Generative AI Project 3
+# AI Image Generation using Generative Models
 
-## AI Image Generator using Hugging Face
+## Overview
 
-This project generates AI images from text prompts using the Hugging Face Inference API.
+This project demonstrates the implementation of Generative AI for image synthesis from natural language prompts. It was developed during my AI Internship to explore practical AI image generation workflows.
 
-### Features
+## Features
 
-- Generate AI images from text prompts
-- Uses Hugging Face Inference Client
-- Saves generated images automatically
-- Secure API key using .env
+- Text-to-Image Generation
+- Prompt Engineering
+- AI Image Synthesis
+- Interactive User Interface
+- Python Implementation
 
-### Technologies
+## Technologies Used
 
 - Python
-- Hugging Face Hub
-- python-dotenv
-- Pillow
+- Generative AI
+- Image Generation Models
+- Flask
+- HTML
+- CSS
 
-### Project Structure
-
-GenerativeAI_Project3
-│
-├── outputs
-├── prompts
-├── venv
-├── app.py
-├── .env
-├── README.md
-└── requirements.txt
-
-### How to Run
-
-1. Create virtual environment
+## Folder Structure
 
 ```
-python -m venv venv
+GenerativeAI-Image-Generation/
+│── app.py
+│── requirements.txt
+│── templates/
+│── static/
+│── README.md
 ```
 
-2. Activate environment
+## Installation
 
-```
-venv\Scripts\activate
+Clone the repository
+
+```bash
+git clone https://github.com/yourusername/GenerativeAI-Image-Generation.git
 ```
 
-3. Install packages
+Install dependencies
 
-```
+```bash
 pip install -r requirements.txt
 ```
 
-4. Run project
+Run
 
-```
+```bash
 python app.py
 ```
 
-### Author
+## Learning Outcomes
 
-Tahreem Ilyas
+- Image Generation
+- Prompt Engineering
+- AI Model Integration
+- Python Programming
+- Web Application Development
+
+## Future Enhancements
+
+- High-resolution image generation
+- Multiple AI model support
+- Image editing features
+- Download and sharing options
+
+## Internship
+
+Developed during my AI Internship to gain practical experience with Generative AI image generation technologies and real-world AI application development.
+
+## Author
+
+**Milhan Musharaf**
+
+BS Artificial Intelligence
+
+University of Wah
