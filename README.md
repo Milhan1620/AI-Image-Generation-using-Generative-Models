@@ -1,2 +1,61 @@
-# AI-Image-Generation-using-Generative-Models
-A Generative AI project created during my AI Internship that generates high-quality images from natural language prompts using modern AI image generation techniques. The project highlights prompt engineering, image synthesis, and AI application development.
+# Generative AI Project 3
+
+## AI Image Generator using Hugging Face
+
+This project generates AI images from text prompts using the Hugging Face Inference API.
+
+### Features
+
+- Generate AI images from text prompts
+- Uses Hugging Face Inference Client
+- Saves generated images automatically
+- Secure API key using .env
+
+### Technologies
+
+- Python
+- Hugging Face Hub
+- python-dotenv
+- Pillow
+
+### Project Structure
+
+GenerativeAI_Project3
+│
+├── outputs
+├── prompts
+├── venv
+├── app.py
+├── .env
+├── README.md
+└── requirements.txt
+
+### How to Run
+
+1. Create virtual environment
+
+```
+python -m venv venv
+```
+
+2. Activate environment
+
+```
+venv\Scripts\activate
+```
+
+3. Install packages
+
+```
+pip install -r requirements.txt
+```
+
+4. Run project
+
+```
+python app.py
+```
+
+### Author
+
+Tahreem Ilyas
